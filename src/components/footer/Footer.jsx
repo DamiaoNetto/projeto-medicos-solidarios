@@ -1,4 +1,4 @@
-import S from "./Footer.module.scss";
+import S from "./footer.module.scss";
 import { FaHeart, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
 import Logo from '../../assets/logo.png'
 
